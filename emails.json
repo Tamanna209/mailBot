@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "from": "customer1@gmail.com",
+    "subject": "Product not working",
+    "body": "I ordered a wireless mouse last week. It's not connecting to my laptop. Please help."
+  },
+  {
+    "id": 2,
+    "from": "potential@company.com",
+    "subject": "Pricing query",
+    "body": "Hi, I want to know the price of your premium plan. Also do you offer discount for yearly subscription?"
+  },
+  {
+    "id": 3,
+    "from": "spammer@xyz.net",
+    "subject": "WIN $1000 NOW!!!",
+    "body": "Congratulations! You have won a lottery. Click here to claim your prize immediately."
+  }
+]

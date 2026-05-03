@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Email Auto-Responder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-pattern" aria-hidden="true"></div>
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-icon">✉</span>
+          <div>
+            <h1>Email Auto-Responder</h1>
+            <p class="tagline">JSON in → AI classify → rules → log out</p>
+          </div>
+        </div>
+        <button type="button" id="btn-run" class="btn btn-primary">
+          <span class="btn-text">Run bot</span>
+          <span class="btn-spinner" hidden aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="panel" id="section-input">
+        <h2>Input <code>emails.json</code></h2>
+        <p class="hint">Edit the file on disk to change samples, then refresh this page.</p>
+        <div id="emails-preview" class="email-cards"></div>
+      </section>
+
+      <section class="panel panel-hidden" id="section-results" hidden>
+        <h2>Results</h2>
+        <div id="summary-bar" class="summary-bar"></div>
+        <div class="table-wrap">
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>From</th>
+                <th>Subject</th>
+                <th>Category</th>
+                <th>Reply</th>
+              </tr>
+            </thead>
+            <tbody id="results-body"></tbody>
+          </table>
+        </div>
+        <details class="log-details">
+          <summary>bot_log.txt</summary>
+          <pre id="log-pre" class="log-pre"></pre>
+        </details>
+      </section>
+
+      <div id="error-banner" class="error-banner" role="alert" hidden></div>
+    </main>
+
+    <footer class="footer">
+      <span>CLI: <code>npm start</code></span>
+      <span>·</span>
+      <span>UI: <code>npm run web</code></span>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
